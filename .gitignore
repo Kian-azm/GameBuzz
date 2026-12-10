@@ -1,0 +1,38 @@
+
+# ==========================================
+# Visual Studio
+# ==========================================
+.vs/
+
+# ==========================================
+# Unreal Engine - Generated folders
+# ==========================================
+Proto/DerivedDataCache/
+Proto/Intermediate/
+Proto/Saved/
+Proto/Binaries/
+
+# ==========================================
+# Unreal Engine - Temporary files
+# ==========================================
+*.tmp
+*.log
+*.dmp
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.VC.db
+*.opendb
+
+# ==========================================
+# Operating System
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# IDE and editor files
+# ==========================================
+*.code-workspace
