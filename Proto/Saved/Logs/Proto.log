@@ -2265,3 +2265,486 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.10-06.09.55:018][373]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
 [2026.12.10-06.09.55:028][373]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 14.686728 seconds
 [2026.12.10-06.09.55:517][420]LogUObjectHash: Compacting FUObjectHashTables data took   1.29ms
+[2026.12.10-06.10.09:774][648]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 213.467957
+[2026.12.10-06.10.10:185][651]LogEOSSDK: Warning: LogHttp: 000001CB85D43600: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.10.10:185][651]LogEOSSDK: Warning: LogHttp: 000001CB85D43600: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.10.10:185][651]LogEOSSDK: Warning: LogHttp: 000001CB85D43600: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.10.10:185][652]LogEOSSDK: Warning: LogHttp: 000001CB85D43600: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.10.10:185][652]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.10.10:185][652]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.10.10:198][652]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 2.788232 seconds
+[2026.12.10-06.10.11:498][765]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.10-06.10.11:504][765]LogContentBundle: [Lvl_ThirdPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.10-06.10.11:504][765]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.12.10-06.10.11:505][765]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 767 us (total: 6.742 ms)
+[2026.12.10-06.10.11:505][765]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.10-06.10.11:539][765]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.10-06.10.11:546][765]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.10-06.10.11:547][765]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 1.383 ms (total: 11.268 ms)
+[2026.12.10-06.10.11:547][765]LogPlayLevel: PIE: StaticDuplicateObject took: (0.007933s)
+[2026.12.10-06.10.11:547][765]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson to /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson (0.007978s)
+[2026.12.10-06.10.11:576][765]LogUObjectHash: Compacting FUObjectHashTables data took   1.31ms
+[2026.12.10-06.10.11:578][765]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.12.10-06.10.11:579][765]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.10-06.10.11:579][765]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.10-06.10.11:579][765]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.10-06.10.11:579][765]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.10-06.10.11:580][765]LogWorldPartition: Display: WorldPartition initialize took 1.666 ms (total: 55.789 ms)
+[2026.12.10-06.10.11:581][765]LogPlayLevel: PIE: World Init took: (0.003532s)
+[2026.12.10-06.10.11:581][765]LogAudio: Display: Creating Audio Device:                 Id: 10, Scope: Unique, Realtime: True
+[2026.12.10-06.10.11:581][765]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.10-06.10.11:581][765]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.10-06.10.11:581][765]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.10-06.10.11:581][765]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.10-06.10.11:581][765]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.10-06.10.11:581][765]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.10-06.10.11:581][765]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.10-06.10.11:581][765]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.10-06.10.11:582][765]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.10-06.10.11:582][765]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.10-06.10.11:582][765]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.10-06.10.11:584][765]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.10-06.10.11:630][765]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.12.10-06.10.11:630][765]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.10-06.10.11:630][765]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.10-06.10.11:630][765]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.10-06.10.11:631][765]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=10
+[2026.12.10-06.10.11:631][765]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=10
+[2026.12.10-06.10.11:633][765]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=10
+[2026.12.10-06.10.11:633][765]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=10
+[2026.12.10-06.10.11:633][765]LogInit: FAudioDevice initialized with ID 10.
+[2026.12.10-06.10.11:633][765]LogAudio: Display: Audio Device (ID: 10) registered with world 'Lvl_ThirdPerson'.
+[2026.12.10-06.10.11:633][765]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 10
+[2026.12.10-06.10.11:637][765]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.10-06.10.11:640][765]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 100) at 2026.12.10-09.40.11
+[2026.12.10-06.10.11:640][765]LogWorld: Bringing up level for play took: 0.002510
+[2026.12.10-06.10.11:643][765]LogOnline: OSS: Created online subsystem instance for: :Context_13
+[2026.12.10-06.10.11:646][765]PIE: Server logged in
+[2026.12.10-06.10.11:648][765]PIE: Play in editor total start time 0.144 seconds.
+[2026.12.10-06.10.12:981][883]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 216.675781
+[2026.12.10-06.10.13:005][885]LogEOSSDK: Warning: LogHttp: 000001CB7E543C00: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.10.13:005][885]LogEOSSDK: Warning: LogHttp: 000001CB7E543C00: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.10.13:005][885]LogEOSSDK: Warning: LogHttp: 000001CB7E543C00: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.10.13:005][885]LogEOSSDK: Warning: LogHttp: 000001CB7E543C00: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.10.13:005][885]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.10.13:005][885]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.10.13:016][886]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 5.516648 seconds
+[2026.12.10-06.10.15:348][ 91]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-06.10.15:348][ 91]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.10-06.10.15:348][ 91]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-06.10.15:350][ 91]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-06.10.15:350][ 91]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.12.10-06.10.15:352][ 91]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.10-06.10.15:357][ 91]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-06.10.15:385][ 91]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-06.10.15:385][ 91]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 10
+[2026.12.10-06.10.15:385][ 91]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10, StreamState=4
+[2026.12.10-06.10.15:387][ 91]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10, StreamState=2
+[2026.12.10-06.10.15:399][ 91]LogUObjectHash: Compacting FUObjectHashTables data took   1.97ms
+[2026.12.10-06.10.15:430][ 92]LogPlayLevel: Display: Destroying online subsystem :Context_13
+[2026.12.10-06.10.16:870][224]LogStreaming: Display: FlushAsyncLoading(561): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.10-06.10.18:532][377]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 222.225220
+[2026.12.10-06.10.18:583][382]LogEOSSDK: Warning: LogHttp: 000001CB9F652400: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.10.18:583][382]LogEOSSDK: Warning: LogHttp: 000001CB9F652400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.10.18:583][382]LogEOSSDK: Warning: LogHttp: 000001CB9F652400: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.10.18:583][382]LogEOSSDK: Warning: LogHttp: 000001CB9F652400: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.10.18:583][383]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.10.18:583][383]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.10.18:593][383]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 13.601733 seconds
+[2026.12.10-06.10.20:078][529]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_4
+[2026.12.10-06.10.24:173][866]LogAssetEditorSubsystem: Opening Asset editor for MaterialInstanceConstant /Game/StylizedProvencal/Materials/MI_PP_ToonShading.MI_PP_ToonShading
+[2026.12.10-06.10.24:177][866]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_5
+[2026.12.10-06.10.24:184][866]LogStreaming: Display: FlushAsyncLoading(562): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.10-06.10.26:780][985]LogSlate: Window 'MI_PP_ToonShading' being destroyed
+[2026.12.10-06.10.32:187][510]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 235.881149
+[2026.12.10-06.10.32:208][512]LogEOSSDK: Warning: LogHttp: 000001CBA038A800: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.10.32:208][512]LogEOSSDK: Warning: LogHttp: 000001CBA038A800: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.10.32:208][512]LogEOSSDK: Warning: LogHttp: 000001CBA038A800: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.10.32:208][512]LogEOSSDK: Warning: LogHttp: 000001CBA038A800: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.10.32:208][512]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.10.32:208][513]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.10.32:217][513]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 3.530137 seconds
+[2026.12.10-06.10.35:739][859]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 239.432556
+[2026.12.10-06.10.35:768][862]LogEOSSDK: Warning: LogHttp: 000001CBA038C600: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.10.35:768][862]LogEOSSDK: Warning: LogHttp: 000001CBA038C600: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.10.35:768][862]LogEOSSDK: Warning: LogHttp: 000001CBA038C600: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.10.35:768][862]LogEOSSDK: Warning: LogHttp: 000001CBA038C600: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.10.35:768][862]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.10.35:768][863]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.10.35:777][863]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 4.354991 seconds
+[2026.12.10-06.10.36:339][918]LogEOSSDK: Warning: LogHttp: 000001CBA038DE00: invalid HTTP response code received. URL: https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7B63C05DE5-4CB6-AA4F-4A05-6192A093FF0B%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.10.36:339][919]LogEOSSDK: Warning: LogHttp: 000001CBA038DE00: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.10.36:339][919]LogEOSSDK: Warning: LogHttp: 000001CBA038DE00: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.10.36:339][919]LogEOSSDK: Warning: LogHttp: 000001CBA038DE00: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.10.36:339][919]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7B63C05DE5-4CB6-AA4F-4A05-6192A093FF0B%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents
+[2026.12.10-06.10.37:018][984]LogHttp: Warning: 000001CBA0311500: request failed, libcurl error: 6 (Could not resolve hostname)
+[2026.12.10-06.10.37:018][984]LogHttp: Warning: 000001CBA0311500: libcurl info message cache 0 (Could not resolve host: datarouter.ol.epicgames.com)
+[2026.12.10-06.10.37:018][984]LogHttp: Warning: 000001CBA0311500: libcurl info message cache 1 (shutting down connection #3)
+[2026.12.10-06.10.37:018][984]LogHttp: Warning: 000001CBA0311500 POST https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BA0163D98-4EF7-32F5-254B-BAB16F4D4471%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.6.1-44394996%2B%2B%2BUE5%2BRelease-5.6&UserID=17922296463c94049ba1a9a8d171121e%7C9d08a1fad66e4f55ac4cf97214dbd269%7C5fd66919-b8b7-4152-9ce6-5c14e20283ad&AppEnvironment=datacollector-binary&UploadType=eteventstream completed with reason 'ConnectionError' after 0.01s
+[2026.12.10-06.10.40:132][292]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 243.826187
+[2026.12.10-06.10.40:163][295]LogEOSSDK: Warning: LogHttp: 000001CBA0388400: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.10.40:163][295]LogEOSSDK: Warning: LogHttp: 000001CBA0388400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.10.40:163][296]LogEOSSDK: Warning: LogHttp: 000001CBA0388400: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.10.40:163][296]LogEOSSDK: Warning: LogHttp: 000001CBA0388400: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.10.40:163][296]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.10.40:163][296]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.10.40:172][296]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 15.398418 seconds
+[2026.12.10-06.10.40:192][298]LogEOSSDK: Warning: LogEOSAnalytics: Unable to get the client auth token. Last result: EOS_NoConnection.
+[2026.12.10-06.10.43:801][657]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.10-06.10.43:897][657]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/StylizedProvencal/Materials/MI_PP_ToonShading] ([1] browsable assets)...
+[2026.12.10-06.10.43:916][657]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/StylizedProvencal/Materials/MI_PP_ToonShading.MI_PP_ToonShading]
+[2026.12.10-06.10.43:916][657]OBJ SavePackage: Finished generating thumbnails for package [/Game/StylizedProvencal/Materials/MI_PP_ToonShading]
+[2026.12.10-06.10.43:916][657]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/StylizedProvencal/Materials/MI_PP_ToonShading" FILE="../../../../../GameBuzz/Proto/Content/StylizedProvencal/Materials/MI_PP_ToonShading.uasset" SILENT=true
+[2026.12.10-06.10.43:962][657]LogUObjectHash: Compacting FUObjectHashTables data took   1.30ms
+[2026.12.10-06.10.43:989][657]LogUObjectHash: Compacting FUObjectHashTables data took   1.26ms
+[2026.12.10-06.10.43:997][657]LogSavePackage: Moving output files for package: /Game/StylizedProvencal/Materials/MI_PP_ToonShading
+[2026.12.10-06.10.43:999][657]LogSavePackage: Moving '../../../../../GameBuzz/Proto/Saved/MI_PP_ToonShadingC4BA31F249ADC06C40A32DBD96B815F2.tmp' to '../../../../../GameBuzz/Proto/Content/StylizedProvencal/Materials/MI_PP_ToonShading.uasset'
+[2026.12.10-06.10.44:011][657]LogFileHelpers: InternalPromptForCheckoutAndSave took 210.306 ms (total: 919.892 ms)
+[2026.12.10-06.10.44:163][657]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.10-06.10.44:163][657]LogContentValidation: Enabled validators:
+[2026.12.10-06.10.44:163][657]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.10-06.10.44:163][657]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.10-06.10.44:163][657]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.10-06.10.44:163][657]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.10-06.10.44:163][657]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.10-06.10.44:163][657]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.10-06.10.44:163][657]AssetCheck: /Game/StylizedProvencal/Materials/MI_PP_ToonShading Validating asset
+[2026.12.10-06.10.44:178][657]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../GameBuzz/Proto/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.10-06.10.45:212][756]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.10-06.10.45:219][756]LogContentBundle: [Lvl_ThirdPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.10-06.10.45:219][756]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.12.10-06.10.45:219][756]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 813 us (total: 7.555 ms)
+[2026.12.10-06.10.45:220][756]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.10-06.10.45:247][756]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.10-06.10.45:253][756]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.10-06.10.45:255][756]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 1.339 ms (total: 12.607 ms)
+[2026.12.10-06.10.45:255][756]LogPlayLevel: PIE: StaticDuplicateObject took: (0.007774s)
+[2026.12.10-06.10.45:255][756]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson to /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson (0.007821s)
+[2026.12.10-06.10.45:284][756]LogUObjectHash: Compacting FUObjectHashTables data took   1.43ms
+[2026.12.10-06.10.45:285][756]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.12.10-06.10.45:287][756]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.10-06.10.45:287][756]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.10-06.10.45:287][756]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.10-06.10.45:287][756]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.10-06.10.45:288][756]LogWorldPartition: Display: WorldPartition initialize took 1.715 ms (total: 57.504 ms)
+[2026.12.10-06.10.45:288][756]LogPlayLevel: PIE: World Init took: (0.003658s)
+[2026.12.10-06.10.45:290][756]LogAudio: Display: Creating Audio Device:                 Id: 11, Scope: Unique, Realtime: True
+[2026.12.10-06.10.45:290][756]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.10-06.10.45:290][756]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.10-06.10.45:290][756]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.10-06.10.45:290][756]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.10-06.10.45:290][756]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.10-06.10.45:290][756]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.10-06.10.45:290][756]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.10-06.10.45:290][756]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.10-06.10.45:290][756]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.10-06.10.45:290][756]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.10-06.10.45:290][756]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.10-06.10.45:292][756]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.10-06.10.45:339][756]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.12.10-06.10.45:339][756]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.10-06.10.45:339][756]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.10-06.10.45:339][756]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.10-06.10.45:339][756]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=11
+[2026.12.10-06.10.45:339][756]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=11
+[2026.12.10-06.10.45:342][756]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=11
+[2026.12.10-06.10.45:342][756]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=11
+[2026.12.10-06.10.45:342][756]LogInit: FAudioDevice initialized with ID 11.
+[2026.12.10-06.10.45:342][756]LogAudio: Display: Audio Device (ID: 11) registered with world 'Lvl_ThirdPerson'.
+[2026.12.10-06.10.45:342][756]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 11
+[2026.12.10-06.10.45:346][756]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.10-06.10.45:349][756]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 100) at 2026.12.10-09.40.45
+[2026.12.10-06.10.45:350][756]LogWorld: Bringing up level for play took: 0.002804
+[2026.12.10-06.10.45:352][756]LogOnline: OSS: Created online subsystem instance for: :Context_16
+[2026.12.10-06.10.45:356][756]PIE: Server logged in
+[2026.12.10-06.10.45:358][756]PIE: Play in editor total start time 0.139 seconds.
+[2026.12.10-06.10.55:570][672]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 259.263031
+[2026.12.10-06.10.55:622][677]LogEOSSDK: Warning: LogHttp: 000001CBB06A6000: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.10.55:622][677]LogEOSSDK: Warning: LogHttp: 000001CBB06A6000: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.10.55:622][677]LogEOSSDK: Warning: LogHttp: 000001CBB06A6000: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.10.55:622][677]LogEOSSDK: Warning: LogHttp: 000001CBB06A6000: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.10.55:622][677]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.10.55:622][678]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.10.55:632][678]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 2.194830 seconds
+[2026.12.10-06.10.56:534][764]Set new viewmode: Wireframe
+[2026.12.10-06.10.57:824][871]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 261.517487
+[2026.12.10-06.10.57:864][875]LogEOSSDK: Warning: LogHttp: 000001CBB06ABA00: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.10.57:864][875]LogEOSSDK: Warning: LogHttp: 000001CBB06ABA00: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.10.57:864][875]LogEOSSDK: Warning: LogHttp: 000001CBB06ABA00: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.10.57:864][875]LogEOSSDK: Warning: LogHttp: 000001CBB06ABA00: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.10.57:864][876]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.10.57:864][876]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.10.57:874][876]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 4.784814 seconds
+[2026.12.10-06.11.02:651][328]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 266.343689
+[2026.12.10-06.11.02:700][333]LogEOSSDK: Warning: LogHttp: 000001CACB296C00: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.11.02:700][333]LogEOSSDK: Warning: LogHttp: 000001CACB296C00: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.11.02:700][333]LogEOSSDK: Warning: LogHttp: 000001CACB296C00: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.11.02:700][333]LogEOSSDK: Warning: LogHttp: 000001CACB296C00: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.11.02:700][333]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.11.02:700][334]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.11.02:710][334]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 13.177649 seconds
+[2026.12.10-06.11.05:102][574]Set new viewmode: Lit
+[2026.12.10-06.11.05:477][609]Set new viewmode: Lit_DetailLighting
+[2026.12.10-06.11.05:883][646]Set new viewmode: Lit
+[2026.12.10-06.11.06:482][701]Set new viewmode: Lit_DetailLighting
+[2026.12.10-06.11.07:684][814]Set new viewmode: Lit
+[2026.12.10-06.11.11:627][171]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-06.11.11:627][171]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.10-06.11.11:627][171]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-06.11.11:629][171]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-06.11.11:629][171]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.12.10-06.11.11:631][171]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.10-06.11.11:637][171]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-06.11.11:669][171]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.10-06.11.11:669][171]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 11
+[2026.12.10-06.11.11:669][171]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=11, StreamState=4
+[2026.12.10-06.11.11:672][171]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=11, StreamState=2
+[2026.12.10-06.11.11:678][171]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-06.11.11:681][171]LogUObjectHash: Compacting FUObjectHashTables data took   1.66ms
+[2026.12.10-06.11.11:714][172]LogPlayLevel: Display: Destroying online subsystem :Context_16
+[2026.12.10-06.11.15:882][562]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 279.575317
+[2026.12.10-06.11.15:903][564]LogEOSSDK: Warning: LogHttp: 000001CBB10DA800: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.11.15:903][564]LogEOSSDK: Warning: LogHttp: 000001CBB10DA800: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.11.15:903][564]LogEOSSDK: Warning: LogHttp: 000001CBB10DA800: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.11.15:903][564]LogEOSSDK: Warning: LogHttp: 000001CBB10DA800: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.11.15:903][564]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.11.15:903][564]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.11.15:912][565]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 2.009461 seconds
+[2026.12.10-06.11.17:922][760]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 281.615051
+[2026.12.10-06.11.17:952][763]LogEOSSDK: Warning: LogHttp: 000001CBB10D2400: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.11.17:952][763]LogEOSSDK: Warning: LogHttp: 000001CBB10D2400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.11.17:952][763]LogEOSSDK: Warning: LogHttp: 000001CBB10D2400: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.11.17:952][763]LogEOSSDK: Warning: LogHttp: 000001CBB10D2400: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.11.17:952][763]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.11.17:952][763]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.11.17:962][764]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 6.663045 seconds
+[2026.12.10-06.11.19:516][915]LogSlate: Window 'Color Picker' being destroyed
+[2026.12.10-06.11.20:185][979]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.10-06.11.20:287][979]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/StylizedProvencal/Materials/MI_PP_ToonShading] ([1] browsable assets)...
+[2026.12.10-06.11.20:306][979]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/StylizedProvencal/Materials/MI_PP_ToonShading.MI_PP_ToonShading]
+[2026.12.10-06.11.20:306][979]OBJ SavePackage: Finished generating thumbnails for package [/Game/StylizedProvencal/Materials/MI_PP_ToonShading]
+[2026.12.10-06.11.20:306][979]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/StylizedProvencal/Materials/MI_PP_ToonShading" FILE="../../../../../GameBuzz/Proto/Content/StylizedProvencal/Materials/MI_PP_ToonShading.uasset" SILENT=true
+[2026.12.10-06.11.20:331][979]LogUObjectHash: Compacting FUObjectHashTables data took   1.35ms
+[2026.12.10-06.11.20:359][979]LogUObjectHash: Compacting FUObjectHashTables data took   0.65ms
+[2026.12.10-06.11.20:367][979]LogSavePackage: Moving output files for package: /Game/StylizedProvencal/Materials/MI_PP_ToonShading
+[2026.12.10-06.11.20:368][979]LogSavePackage: Moving '../../../../../GameBuzz/Proto/Saved/MI_PP_ToonShadingE1D221AA4D5A648AA61D3CA7E20BF75D.tmp' to '../../../../../GameBuzz/Proto/Content/StylizedProvencal/Materials/MI_PP_ToonShading.uasset'
+[2026.12.10-06.11.20:376][979]LogFileHelpers: InternalPromptForCheckoutAndSave took 189.642 ms (total: 1.10 sec)
+[2026.12.10-06.11.20:518][979]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.10-06.11.20:519][979]LogContentValidation: Enabled validators:
+[2026.12.10-06.11.20:519][979]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.10-06.11.20:519][979]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.10-06.11.20:519][979]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.10-06.11.20:519][979]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.10-06.11.20:519][979]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.10-06.11.20:519][979]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.10-06.11.20:519][979]AssetCheck: /Game/StylizedProvencal/Materials/MI_PP_ToonShading Validating asset
+[2026.12.10-06.11.21:622][ 76]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.10-06.11.21:628][ 76]LogContentBundle: [Lvl_ThirdPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.10-06.11.21:628][ 76]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.12.10-06.11.21:629][ 76]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 959 us (total: 8.515 ms)
+[2026.12.10-06.11.21:629][ 76]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.10-06.11.21:664][ 76]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.10-06.11.21:671][ 76]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.10-06.11.21:672][ 76]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 1.384 ms (total: 13.991 ms)
+[2026.12.10-06.11.21:672][ 76]LogPlayLevel: PIE: StaticDuplicateObject took: (0.007936s)
+[2026.12.10-06.11.21:672][ 76]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson to /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson (0.007988s)
+[2026.12.10-06.11.21:701][ 76]LogUObjectHash: Compacting FUObjectHashTables data took   1.35ms
+[2026.12.10-06.11.21:702][ 76]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.12.10-06.11.21:704][ 76]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.10-06.11.21:704][ 76]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.10-06.11.21:704][ 76]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.10-06.11.21:704][ 76]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.10-06.11.21:707][ 76]LogWorldPartition: Display: WorldPartition initialize took 1.649 ms (total: 59.154 ms)
+[2026.12.10-06.11.21:707][ 76]LogPlayLevel: PIE: World Init took: (0.003542s)
+[2026.12.10-06.11.21:708][ 76]LogAudio: Display: Creating Audio Device:                 Id: 12, Scope: Unique, Realtime: True
+[2026.12.10-06.11.21:708][ 76]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.10-06.11.21:708][ 76]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.10-06.11.21:708][ 76]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.10-06.11.21:708][ 76]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.10-06.11.21:708][ 76]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.10-06.11.21:708][ 76]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.10-06.11.21:708][ 76]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.10-06.11.21:708][ 76]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.10-06.11.21:708][ 76]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.10-06.11.21:708][ 76]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.10-06.11.21:708][ 76]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.10-06.11.21:710][ 76]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.10-06.11.21:755][ 76]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.12.10-06.11.21:755][ 76]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.10-06.11.21:755][ 76]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.10-06.11.21:755][ 76]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.10-06.11.21:756][ 76]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=12
+[2026.12.10-06.11.21:756][ 76]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=12
+[2026.12.10-06.11.21:759][ 76]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=12
+[2026.12.10-06.11.21:759][ 76]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=12
+[2026.12.10-06.11.21:759][ 76]LogInit: FAudioDevice initialized with ID 12.
+[2026.12.10-06.11.21:759][ 76]LogAudio: Display: Audio Device (ID: 12) registered with world 'Lvl_ThirdPerson'.
+[2026.12.10-06.11.21:759][ 76]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 12
+[2026.12.10-06.11.21:763][ 76]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.10-06.11.21:766][ 76]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 100) at 2026.12.10-09.41.21
+[2026.12.10-06.11.21:766][ 76]LogWorld: Bringing up level for play took: 0.002563
+[2026.12.10-06.11.21:769][ 76]LogOnline: OSS: Created online subsystem instance for: :Context_17
+[2026.12.10-06.11.21:772][ 76]PIE: Server logged in
+[2026.12.10-06.11.21:774][ 76]PIE: Play in editor total start time 0.146 seconds.
+[2026.12.10-06.11.24:618][321]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 288.310638
+[2026.12.10-06.11.24:663][325]LogEOSSDK: Warning: LogHttp: 000001CACB30DE00: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.11.24:663][325]LogEOSSDK: Warning: LogHttp: 000001CACB30DE00: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.11.24:663][325]LogEOSSDK: Warning: LogHttp: 000001CACB30DE00: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.11.24:663][325]LogEOSSDK: Warning: LogHttp: 000001CACB30DE00: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.11.24:663][326]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.11.24:663][326]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.11.24:673][326]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 13.632252 seconds
+[2026.12.10-06.11.24:697][328]LogEOSSDK: Warning: LogEOSAnalytics: Unable to get the client auth token. Last result: EOS_NoConnection.
+[2026.12.10-06.11.31:084][902]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-06.11.31:084][902]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.10-06.11.31:084][902]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-06.11.31:085][902]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-06.11.31:085][902]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.12.10-06.11.31:087][902]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.10-06.11.31:094][902]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-06.11.31:120][902]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-06.11.31:120][902]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 12
+[2026.12.10-06.11.31:120][902]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=12, StreamState=4
+[2026.12.10-06.11.31:123][902]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=12, StreamState=2
+[2026.12.10-06.11.31:133][902]LogUObjectHash: Compacting FUObjectHashTables data took   1.66ms
+[2026.12.10-06.11.31:165][903]LogPlayLevel: Display: Destroying online subsystem :Context_17
+[2026.12.10-06.11.36:349][394]LogEOSSDK: Warning: LogHttp: 000001CB85070C00: invalid HTTP response code received. URL: https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7B63C05DE5-4CB6-AA4F-4A05-6192A093FF0B%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.11.36:349][394]LogEOSSDK: Warning: LogHttp: 000001CB85070C00: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.11.36:349][394]LogEOSSDK: Warning: LogHttp: 000001CB85070C00: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.11.36:349][394]LogEOSSDK: Warning: LogHttp: 000001CB85070C00: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.11.36:349][394]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7B63C05DE5-4CB6-AA4F-4A05-6192A093FF0B%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents
+[2026.12.10-06.11.37:020][459]LogHttp: Warning: 000001CB7DAA0700: request failed, libcurl error: 6 (Could not resolve hostname)
+[2026.12.10-06.11.37:020][459]LogHttp: Warning: 000001CB7DAA0700: libcurl info message cache 0 (Could not resolve host: datarouter.ol.epicgames.com)
+[2026.12.10-06.11.37:020][459]LogHttp: Warning: 000001CB7DAA0700: libcurl info message cache 1 (shutting down connection #4)
+[2026.12.10-06.11.37:020][459]LogHttp: Warning: 000001CB7DAA0700 POST https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BA0163D98-4EF7-32F5-254B-BAB16F4D4471%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.6.1-44394996%2B%2B%2BUE5%2BRelease-5.6&UserID=17922296463c94049ba1a9a8d171121e%7C9d08a1fad66e4f55ac4cf97214dbd269%7C5fd66919-b8b7-4152-9ce6-5c14e20283ad&AppEnvironment=datacollector-binary&UploadType=eteventstream completed with reason 'ConnectionError' after 0.01s
+[2026.12.10-06.11.38:212][578]LogSlate: Window 'Color Picker' being destroyed
+[2026.12.10-06.11.38:303][584]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 301.995209
+[2026.12.10-06.11.38:329][587]LogEOSSDK: Warning: LogHttp: 000001CB218D5400: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.11.38:329][587]LogEOSSDK: Warning: LogHttp: 000001CB218D5400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.11.38:329][587]LogEOSSDK: Warning: LogHttp: 000001CB218D5400: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.11.38:329][588]LogEOSSDK: Warning: LogHttp: 000001CB218D5400: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.11.38:329][588]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.11.38:329][588]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.11.38:339][588]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 2.837733 seconds
+[2026.12.10-06.11.39:054][659]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.10-06.11.39:154][659]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/StylizedProvencal/Materials/MI_PP_ToonShading] ([1] browsable assets)...
+[2026.12.10-06.11.39:174][659]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/StylizedProvencal/Materials/MI_PP_ToonShading.MI_PP_ToonShading]
+[2026.12.10-06.11.39:174][659]OBJ SavePackage: Finished generating thumbnails for package [/Game/StylizedProvencal/Materials/MI_PP_ToonShading]
+[2026.12.10-06.11.39:174][659]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/StylizedProvencal/Materials/MI_PP_ToonShading" FILE="../../../../../GameBuzz/Proto/Content/StylizedProvencal/Materials/MI_PP_ToonShading.uasset" SILENT=true
+[2026.12.10-06.11.39:204][659]LogUObjectHash: Compacting FUObjectHashTables data took   1.34ms
+[2026.12.10-06.11.39:230][659]LogUObjectHash: Compacting FUObjectHashTables data took   0.67ms
+[2026.12.10-06.11.39:241][659]LogSavePackage: Moving output files for package: /Game/StylizedProvencal/Materials/MI_PP_ToonShading
+[2026.12.10-06.11.39:241][659]LogSavePackage: Moving '../../../../../GameBuzz/Proto/Saved/MI_PP_ToonShadingE6F45660485E2E7D492F4FA80175D311.tmp' to '../../../../../GameBuzz/Proto/Content/StylizedProvencal/Materials/MI_PP_ToonShading.uasset'
+[2026.12.10-06.11.39:250][659]LogFileHelpers: InternalPromptForCheckoutAndSave took 195.994 ms (total: 1.30 sec)
+[2026.12.10-06.11.39:367][659]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.10-06.11.39:367][659]LogContentValidation: Enabled validators:
+[2026.12.10-06.11.39:367][659]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.10-06.11.39:367][659]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.10-06.11.39:367][659]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.10-06.11.39:367][659]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.10-06.11.39:367][659]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.10-06.11.39:367][659]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.10-06.11.39:367][659]AssetCheck: /Game/StylizedProvencal/Materials/MI_PP_ToonShading Validating asset
+[2026.12.10-06.11.41:171][829]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 304.863403
+[2026.12.10-06.11.41:210][833]LogEOSSDK: Warning: LogHttp: 000001CB8899D200: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.11.41:211][833]LogEOSSDK: Warning: LogHttp: 000001CB8899D200: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.11.41:211][833]LogEOSSDK: Warning: LogHttp: 000001CB8899D200: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.11.41:211][834]LogEOSSDK: Warning: LogHttp: 000001CB8899D200: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.11.41:211][834]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.11.41:211][834]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.11.41:220][834]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 5.829279 seconds
+[2026.12.10-06.11.41:635][870]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.10-06.11.41:643][870]LogContentBundle: [Lvl_ThirdPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.10-06.11.41:643][870]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.12.10-06.11.41:643][870]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 998 us (total: 9.513 ms)
+[2026.12.10-06.11.41:645][870]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.10-06.11.41:665][870]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.10-06.11.41:671][870]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.10-06.11.41:673][870]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 1.246 ms (total: 15.238 ms)
+[2026.12.10-06.11.41:673][870]LogPlayLevel: PIE: StaticDuplicateObject took: (0.007546s)
+[2026.12.10-06.11.41:673][870]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson to /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson (0.007596s)
+[2026.12.10-06.11.41:703][870]LogUObjectHash: Compacting FUObjectHashTables data took   1.64ms
+[2026.12.10-06.11.41:704][870]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.12.10-06.11.41:706][870]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.10-06.11.41:706][870]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.10-06.11.41:706][870]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.10-06.11.41:706][870]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.10-06.11.41:708][870]LogWorldPartition: Display: WorldPartition initialize took 1.900 ms (total: 61.055 ms)
+[2026.12.10-06.11.41:708][870]LogPlayLevel: PIE: World Init took: (0.004156s)
+[2026.12.10-06.11.41:709][870]LogAudio: Display: Creating Audio Device:                 Id: 13, Scope: Unique, Realtime: True
+[2026.12.10-06.11.41:709][870]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.10-06.11.41:709][870]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.10-06.11.41:709][870]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.10-06.11.41:709][870]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.10-06.11.41:709][870]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.10-06.11.41:709][870]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.10-06.11.41:709][870]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.10-06.11.41:709][870]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.10-06.11.41:709][870]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.10-06.11.41:709][870]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.10-06.11.41:709][870]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.10-06.11.41:713][870]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.10-06.11.41:760][870]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.12.10-06.11.41:760][870]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.10-06.11.41:760][870]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.10-06.11.41:760][870]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.10-06.11.41:761][870]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=13
+[2026.12.10-06.11.41:761][870]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=13
+[2026.12.10-06.11.41:763][870]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=13
+[2026.12.10-06.11.41:763][870]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=13
+[2026.12.10-06.11.41:763][870]LogInit: FAudioDevice initialized with ID 13.
+[2026.12.10-06.11.41:763][870]LogAudio: Display: Audio Device (ID: 13) registered with world 'Lvl_ThirdPerson'.
+[2026.12.10-06.11.41:764][870]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 13
+[2026.12.10-06.11.41:767][870]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.10-06.11.41:770][870]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 100) at 2026.12.10-09.41.41
+[2026.12.10-06.11.41:771][870]LogWorld: Bringing up level for play took: 0.002979
+[2026.12.10-06.11.41:774][870]LogOnline: OSS: Created online subsystem instance for: :Context_18
+[2026.12.10-06.11.41:778][870]PIE: Server logged in
+[2026.12.10-06.11.41:780][870]PIE: Play in editor total start time 0.137 seconds.
+[2026.12.10-06.11.47:041][338]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 310.734680
+[2026.12.10-06.11.47:098][343]LogEOSSDK: Warning: LogHttp: 000001CACB30CC00: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.11.47:098][343]LogEOSSDK: Warning: LogHttp: 000001CACB30CC00: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.11.47:098][343]LogEOSSDK: Warning: LogHttp: 000001CACB30CC00: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.11.47:098][343]LogEOSSDK: Warning: LogHttp: 000001CACB30CC00: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.11.47:098][344]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.11.47:098][344]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.11.47:109][344]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 9.586719 seconds
+[2026.12.10-06.11.56:689][219]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 320.382172
+[2026.12.10-06.11.56:736][223]LogEOSSDK: Warning: LogHttp: 000001CACB296C00: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.11.56:736][223]LogEOSSDK: Warning: LogHttp: 000001CACB296C00: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.11.56:736][223]LogEOSSDK: Warning: LogHttp: 000001CACB296C00: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.11.56:736][224]LogEOSSDK: Warning: LogHttp: 000001CACB296C00: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.11.56:736][224]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.11.56:736][224]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.11.56:748][224]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 2.937895 seconds
+[2026.12.10-06.11.59:676][485]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 323.369507
+[2026.12.10-06.11.59:710][488]LogEOSSDK: Warning: LogHttp: 000001CB222A1E00: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.11.59:710][488]LogEOSSDK: Warning: LogHttp: 000001CB222A1E00: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.11.59:710][488]LogEOSSDK: Warning: LogHttp: 000001CB222A1E00: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.11.59:710][488]LogEOSSDK: Warning: LogHttp: 000001CB222A1E00: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.11.59:710][488]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.11.59:710][488]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.11.59:720][489]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 7.275369 seconds
+[2026.12.10-06.12.06:992][158]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 330.685272
+[2026.12.10-06.12.07:016][160]LogEOSSDK: Warning: LogHttp: 000001CBA0350600: invalid HTTP response code received. URL: https://api.epicgames.dev/sdk/v1/default?platformId=WIN, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.10-06.12.07:016][160]LogEOSSDK: Warning: LogHttp: 000001CBA0350600: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2026.12.10-06.12.07:016][160]LogEOSSDK: Warning: LogHttp: 000001CBA0350600: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2026.12.10-06.12.07:016][161]LogEOSSDK: Warning: LogHttp: 000001CBA0350600: libcurl info message cache 1 (Closing connection)
+[2026.12.10-06.12.07:016][161]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/sdk/v1/default?platformId=WIN
+[2026.12.10-06.12.07:016][161]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[SDKConfig], OperationName=[GetPlatformConfigRoute], Url=[<Redacted>]
+[2026.12.10-06.12.07:026][161]LogEOSSDK: Warning: LogEOS: SDK Config Platform Update Request Failed, Result Code: EOS_NoConnection, Retrying after 12.190069 seconds
+[2026.12.10-06.12.07:864][231]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-06.12.07:865][231]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.10-06.12.07:865][231]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-06.12.07:866][231]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-06.12.07:866][231]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.12.10-06.12.07:868][231]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.10-06.12.07:874][231]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-06.12.07:905][231]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.10-06.12.07:905][231]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 13
+[2026.12.10-06.12.07:905][231]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=13, StreamState=4
+[2026.12.10-06.12.07:907][231]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=13, StreamState=2
+[2026.12.10-06.12.07:914][231]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-06.12.07:919][231]LogUObjectHash: Compacting FUObjectHashTables data took   1.64ms
+[2026.12.10-06.12.07:951][232]LogPlayLevel: Display: Destroying online subsystem :Context_18
+[2026.12.10-06.12.19:402][372]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 343.094574

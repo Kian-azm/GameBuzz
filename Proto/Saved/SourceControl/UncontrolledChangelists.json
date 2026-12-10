@@ -5,7 +5,8 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
-				"E:/GameBuzz/Proto/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset"
+				"E:/GameBuzz/Proto/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"E:/GameBuzz/Proto/Content/StylizedProvencal/Materials/MI_PP_ToonShading.uasset"
 			]
 		}
 	]
